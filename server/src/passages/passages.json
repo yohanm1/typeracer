@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p01",
+    "text": "The quick brown fox jumps over the lazy dog near the riverbank.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p02",
+    "text": "Programming is the art of telling another human what one wants the computer to do.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p03",
+    "text": "Every great developer you know got there by solving problems they were unqualified to solve until they actually did it.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p04",
+    "text": "The best error message is the one that never shows up. Write code that prevents mistakes before they happen.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p05",
+    "text": "In the middle of difficulty lies opportunity. The only way to do great work is to love what you do every single day.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p06",
+    "text": "Software is like entropy: it is difficult to grasp, weighs nothing, and obeys the second law of thermodynamics; it always increases.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p07",
+    "text": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand clearly and maintain easily.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p08",
+    "text": "The most dangerous phrase in the English language is: we have always done it this way. Innovation requires breaking old patterns.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p09",
+    "text": "Simplicity is the soul of efficiency. When you find yourself writing complex code, step back and think about whether there is a simpler approach.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p10",
+    "text": "First, solve the problem. Then, write the code. Too many developers jump straight into coding without understanding the requirements first.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p11",
+    "text": "The function of good software is to make the complex appear simple. A user interface is well designed when the program behaves exactly as the user thought it would.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p12",
+    "text": "Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are by definition not smart enough to debug it.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "p13",
+    "text": "Walking on water and developing software from a specification are easy if both are frozen. The real challenge is adapting to change while keeping the system stable and reliable.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "p14",
+    "text": "Measuring programming progress by lines of code is like measuring aircraft building progress by weight. What matters is the quality of each component and how they work together.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "p15",
+    "text": "There are two ways of constructing a software design: one way is to make it so simple that there are obviously no deficiencies, and the other is to make it so complicated that there are no obvious deficiencies.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "p16",
+    "text": "A language that does not affect the way you think about programming is not worth knowing. Each new paradigm opens doors to solutions you never imagined were possible before.",
+    "difficulty": "hard"
+  },
+  {
+    "id": "p17",
+    "text": "The best thing about a boolean is even if you are wrong, you are only off by a bit. Computer science humor keeps engineers sane during long debugging sessions.",
+    "difficulty": "easy"
+  },
+  {
+    "id": "p18",
+    "text": "Before software can be reusable it first has to be usable. Focus on solving the current problem well, and reusability will follow naturally from clean design principles.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p19",
+    "text": "Talk is cheap. Show me the code. Actions speak louder than words, and working software demonstrates understanding far better than any amount of documentation ever could.",
+    "difficulty": "medium"
+  },
+  {
+    "id": "p20",
+    "text": "It is not enough for code to work. Clean code reads like well-written prose. Each routine you write should tell a story that makes the next developer smile rather than grimace.",
+    "difficulty": "hard"
+  }
+]
